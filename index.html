@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Padaria e Cafeteria Massa Madre | Tubarão</title>
+<meta name="description" content="Bolos, tortas, doces e pães na Massa Madre, em São Bernardo, Tubarão. Monte o seu pedido e envie no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--marinho:#12213d;--azul:#1d3a66;--tijolo:#b8532c;--morango:#c8283c;--creme:#f6ecdc;--papel:#fbf5ea;--tx:#1c1a17;--serif:"Instrument Serif",Georgia,serif;--sans:"Work Sans",system-ui,sans-serif;--pad:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--tx);background:var(--papel);line-height:1.55;font-size:17px;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.w{width:100%;max-width:1160px;margin:0 auto;padding:0 var(--pad)}
+.azulejo{background-color:var(--marinho);background-image:
+ radial-gradient(circle at 50% 50%,transparent 0 9px,rgba(150,185,230,.16) 9px 10px,transparent 10px),
+ radial-gradient(circle at 0 0,rgba(150,185,230,.14) 0 14px,transparent 15px),
+ radial-gradient(circle at 100% 0,rgba(150,185,230,.14) 0 14px,transparent 15px),
+ radial-gradient(circle at 0 100%,rgba(150,185,230,.14) 0 14px,transparent 15px),
+ radial-gradient(circle at 100% 100%,rgba(150,185,230,.14) 0 14px,transparent 15px);background-size:56px 56px}
+.rot{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--tijolo)}
+.escuro .rot{color:#f1b98f}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02}
+h2{font-size:clamp(38px,6.4vw,64px);letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font:600 16px var(--sans);text-decoration:none;background:var(--morango);color:#fff;border-radius:4px}
+.btn.v{background:transparent;color:var(--creme);box-shadow:inset 0 0 0 1.5px rgba(246,236,220,.6)}
+.sec{padding:84px 0}
+/* topo */
+.topo{color:var(--creme);overflow:hidden}
+.topo .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.topo .foto{aspect-ratio:4/4.4;position:relative;margin:0 calc(var(--pad)*-1)}
+.topo .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.topo .foto::after{content:"";position:absolute;inset:auto 0 0 0;height:34%;background:linear-gradient(transparent,var(--marinho))}
+.topo .tx{padding:6px 0 64px}
+.marca{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.marca b{font-family:var(--serif);font-weight:400;font-size:24px;letter-spacing:0;text-transform:none}
+.marca a{text-decoration:none;color:var(--creme);padding:10px 14px;box-shadow:inset 0 0 0 1.5px rgba(246,236,220,.5);border-radius:4px;letter-spacing:.08em;font-size:12px}
+.topo h1{font-size:clamp(54px,14vw,112px);margin:10px 0 18px;letter-spacing:-.02em}
+.topo h1 em{color:#f1b98f}
+.topo p.l{font-size:19px;max-width:30em;color:#e6dccb}
+.topo .bt{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.nota{display:flex;gap:18px;align-items:center;margin-top:34px;padding-top:22px;border-top:1px solid rgba(246,236,220,.25)}
+.nota b{font:400 60px/1 var(--serif);color:#f1b98f}
+.nota span{font-size:15px;color:#e6dccb}
+@media(min-width:900px){
+ .topo{position:relative}.topo .foto{position:absolute;right:0;top:0;bottom:0;width:50vw;aspect-ratio:auto;margin:0}
+ .topo .grid{grid-template-columns:minmax(0,1fr);min-height:min(860px,100vh)}
+ .topo .tx{max-width:54%}.topo h1{font-size:clamp(54px,5.6vw,88px)}
+ .topo .foto::after{inset:0 auto 0 0;width:30%;height:auto;background:linear-gradient(90deg,var(--marinho),transparent)}
+ .topo .tx{padding:40px 40px 60px 0;align-self:center}
+}
+/* vitrine */
+.vit{background:var(--papel)}
+.vit header{margin-bottom:40px;max-width:640px}
+.vit header h2{margin:10px 0 14px}
+.itens{display:grid;grid-template-columns:minmax(0,1fr);gap:46px}
+.it{display:grid;gap:16px;align-content:start}
+.it .pic{aspect-ratio:4/4.6;background:#e9dcc4}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it h3{font-size:36px}
+.it p{color:#4a443b;max-width:28em}
+.it a{font-weight:600;color:var(--morango);text-decoration:none;min-height:48px;display:inline-flex;align-items:center;border-bottom:0}
+.it a::after{content:" →"}
+@media(min-width:700px){.itens{grid-template-columns:repeat(6,minmax(0,1fr));gap:56px 32px}
+ .it{grid-column:span 2}.it:nth-child(1),.it:nth-child(2){grid-column:span 3}.it:nth-child(1) .pic,.it:nth-child(2) .pic{aspect-ratio:4/3.6}
+ .it:nth-child(n+3) .pic{aspect-ratio:4/4.4}}
+/* frase */
+.frase{color:var(--creme);text-align:center}
+.frase p{font:400 clamp(34px,6vw,62px)/1.1 var(--serif);max-width:20em;margin:0 auto}
+.frase .rot{display:block;margin-bottom:22px}
+/* ocasioes */
+.oc{background:var(--creme)}
+.oc h2{margin:10px 0 36px;max-width:12em}
+.ocs{display:grid;gap:0;border-top:1.5px solid var(--marinho)}
+.ocs div{padding:26px 0;border-bottom:1.5px solid var(--marinho);display:grid;gap:6px}
+.ocs h3{font-size:34px;color:var(--marinho)}
+.ocs p{color:#4a443b;max-width:34em}
+@media(min-width:800px){.ocs{grid-template-columns:repeat(3,1fr);border-top:0;gap:0}.ocs div{border-top:1.5px solid var(--marinho);padding-right:28px}}
+/* casa */
+.casa .g{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.casa h2{margin:10px 0 18px}
+.casa .fts{display:grid;gap:14px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.casa .fts .pic{aspect-ratio:3/4.4;background:#ddd}
+.casa .fts img{width:100%;height:100%;object-fit:cover}
+.casa .fts .pic:nth-child(2){margin-top:36px}
+.casa ul{list-style:none;padding:0;margin-top:22px;display:grid;gap:12px}
+.casa li{padding-left:26px;position:relative;color:#4a443b}
+.casa li::before{content:"";position:absolute;left:0;top:.55em;width:12px;height:12px;background:var(--tijolo);transform:rotate(45deg) scale(.8)}
+@media(min-width:900px){.casa .g{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:64px}}
+/* galeria */
+.gal{background:#efe2cc}
+.gal h2{margin:10px 0 30px}
+.gal .gg{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.gal .pic{background:#d9c8a8;aspect-ratio:4/3.4}
+.gal img{width:100%;height:100%;object-fit:cover}
+@media(min-width:800px){.gal .gg{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .pic{aspect-ratio:3/4}}
+/* depoimentos */
+.dep h2{margin:10px 0 36px}
+.deps{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.deps figure{background:rgba(246,236,220,.07);box-shadow:inset 0 0 0 1px rgba(246,236,220,.22);padding:30px 26px;border-radius:4px;color:var(--creme)}
+.deps .e{color:#f1b98f;letter-spacing:.2em;font-size:17px}
+.deps blockquote{font:400 25px/1.25 var(--serif);margin:14px 0 20px}
+.deps figcaption{font-size:14px;color:#cdbfa8}
+@media(min-width:800px){.deps{grid-template-columns:1fr 1fr}}
+/* pedido */
+.ped{background:var(--creme)}
+.ped .g{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.ped h2{margin:10px 0 14px}
+form{background:#fff;padding:26px 22px;border-radius:4px;box-shadow:0 0 0 1.5px var(--marinho)}
+fieldset{border:0;padding:0;min-width:0}
+legend{font:400 30px var(--serif);margin-bottom:14px}
+fieldset{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+legend{grid-column:1/-1}
+fieldset label{display:flex;align-items:center;padding:10px 14px;border-radius:4px;box-shadow:inset 0 0 0 1.5px #c9baa0;font-size:15.5px;line-height:1.25;background:#fff}
+fieldset label:has(input[type=checkbox]:checked){background:var(--marinho);color:var(--creme);box-shadow:none}
+fieldset label:has(:focus-visible){outline:3px solid var(--tijolo);outline-offset:2px}
+form>label{display:block;margin:20px 0 6px;font-weight:500;font-size:15px}
+form input[type=text]{border:0;box-shadow:inset 0 0 0 1.5px #c9baa0;border-radius:4px;padding:0 14px;font-family:inherit;background:#fff}
+[data-msg]{margin:18px 0;padding:14px;background:var(--papel);border-left:4px solid var(--tijolo);font-size:15px;color:#3a352d}
+form .btn{width:100%}
+@media(min-width:900px){.ped .g{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:70px;align-items:start}form{padding:36px}}
+/* duvidas */
+.duv h2{margin:10px 0 28px}
+details{border-bottom:1.5px solid var(--marinho)}
+summary{font:400 27px/1.15 var(--serif);padding:16px 0}
+details p{padding:0 0 20px;color:#4a443b;max-width:40em}
+.duv .w{max-width:820px}
+/* horario */
+.hor{color:var(--creme);padding-bottom:140px}
+.hor .g{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+.hor h2{margin:10px 0 18px}
+.hor table{border-collapse:collapse;width:100%;max-width:420px}
+.hor td{padding:12px 0;border-bottom:1px solid rgba(246,236,220,.25);font-size:16px}
+.hor td:last-child{text-align:right;font-weight:600}
+.hor address{font-style:normal;font-size:19px;line-height:1.5}
+.hor .bt{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media(min-width:800px){.hor .g{grid-template-columns:1fr 1fr}.hor{padding-bottom:90px}}
+.rod{background:#0b1529;color:#9fb0cc;font-size:13px;padding:22px 0 100px;text-align:center}
+/* fixo */
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{left:auto;width:260px}.rod{padding-bottom:30px}}
+</style>
+</head>
+<body>
+
+<header class="topo azulejo escuro">
+ <div class="w">
+  <div class="marca"><b>Massa Madre</b><a href="#pedido" data-botao-topo>Pedir</a></div>
+  <div class="grid">
+   <div class="tx">
+    <p class="rot" data-abre="0">Padaria e cafeteria · Tubarão</p>
+    <h1 data-abre="1">Bolo de chocolate com <em>morango</em> pede um café.</h1>
+    <p class="l" data-abre="2">Bolos, tortas, doces e pães no balcão da Massa Madre, no São Bernardo. Escolha o que vai hoje e mande o pedido pelo WhatsApp.</p>
+    <div class="bt" data-abre="3" data-cta-topo>
+     <a class="btn" data-btn href="#pedido">Monte o seu pedido</a>
+     <a class="btn v" data-btn href="#vitrine">Ver a vitrine</a>
+    </div>
+    <div class="nota" data-abre="4"><b>4,8</b><span>nota no Google, com 346 avaliações</span></div>
+   </div>
+   <div class="foto" data-abre="2"><img src="img/bolo-chocolate.jpg" alt="Bolo de chocolate com morango e barra de chocolate no prato" width="960" height="1280"></div>
+  </div>
+ </div>
+</header>
+
+<section class="sec vit" id="vitrine">
+ <div class="w">
+  <header>
+   <p class="rot">A vitrine</p>
+   <h2>O que está no balcão</h2>
+   <p style="color:#4a443b">Cinco jeitos de começar. Toque em pedir e o item já vai para a mensagem.</p>
+  </header>
+  <div class="itens">
+   <article class="it" data-entra="foto"><div class="pic"><img src="img/bolo-detalhe.jpg" alt="Bolo de chocolate com morango" loading="lazy" width="760" height="760"></div>
+    <h3>Bolo de chocolate com morango</h3><p>Massa de chocolate, cobertura cremosa, morango fresco e uma barra de chocolate por cima. Para quem não quer dividir.</p><a data-btn href="#pedido" data-pick="Bolo de chocolate com morango">Pedir este</a></article>
+   <article class="it" data-entra="foto"><div class="pic"><img src="img/torta-uva.jpg" alt="Fatia de torta de uva com creme" loading="lazy" width="1400" height="1867"></div>
+    <h3>Torta de uva</h3><p>Fatia cremosa, com uva por dentro e por cima. Boa para acompanhar o café da tarde.</p><a data-btn href="#pedido" data-pick="Torta de uva">Pedir esta</a></article>
+   <article class="it" data-entra="foto"><div class="pic"><img src="img/bolos-vitrine.jpg" alt="Bolos inteiros na vitrine de vidro" loading="lazy" width="960" height="760"></div>
+    <h3>Bolos da vitrine</h3><p>Os bolos ficam inteiros na vitrine, é só chegar e escolher o seu.</p><a data-btn href="#pedido" data-pick="Bolos da vitrine">Pedir bolo</a></article>
+   <article class="it" data-entra="foto"><div class="pic"><img src="img/doces-vitrine.jpg" alt="Docinhos, tortinhas e potinhos na vitrine" loading="lazy" width="860" height="700"></div>
+    <h3>Doces e tortinhas</h3><p>Docinhos, tortinhas e potinhos individuais, para adoçar o café ou levar para casa.</p><a data-btn href="#pedido" data-pick="Doces e tortinhas">Pedir doces</a></article>
+   <article class="it" data-entra="foto"><div class="pic"><img src="img/paes.jpg" alt="Pães embalados no balcão da padaria" loading="lazy" width="960" height="740"></div>
+    <h3>Pães</h3><p>Os pães ficam no balcão do salão, prontos para levar.</p><a data-btn href="#pedido" data-pick="Pães">Pedir pães</a></article>
+  </div>
+ </div>
+</section>
+
+<section class="sec frase azulejo escuro">
+ <div class="w"><span class="rot">Massa Madre</span>
+  <p data-palavras>Café, doce e pão no mesmo balcão. Um lugar bonito para parar um pouco e voltar com algo gostoso na sacola.</p></div>
+</section>
+
+<section class="sec oc">
+ <div class="w">
+  <p class="rot">Quando pedir</p>
+  <h2>Tem hora certa para a Massa Madre</h2>
+  <div class="ocs">
+   <div data-entra="sobe"><h3>Café da tarde</h3><p>Uma fatia de torta, um café e a mesa ao lado do tijolinho aparente.</p></div>
+   <div data-entra="sobe"><h3>Sobremesa de casa</h3><p>Passa no balcão, escolhe o bolo ou os doces e leva para fechar o almoço em família.</p></div>
+   <div data-entra="sobe"><h3>Pão para a semana</h3><p>Pães embalados, prontos para levar quando você sai do trabalho.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec casa">
+ <div class="w g">
+  <div>
+   <p class="rot">A casa</p>
+   <h2>Salão bonito, balcão cheio</h2>
+   <p style="color:#4a443b">Piso de ladrilho, luminária de palha e uma parede de tijolo com arco aceso. Tem mesinhas para sentar e muita coisa para levar.</p>
+   <ul>
+    <li>Você mesmo se serve no balcão e leva para a mesa.</li>
+    <li>O que for consumido na cafeteria passa pela balança antes.</li>
+    <li>Rua José Manoel Mendes, bairro São Bernardo, Tubarão.</li>
+   </ul>
+  </div>
+  <div class="fts">
+   <div data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão da cafeteria com mesas e parede de tijolo" loading="lazy" width="1000" height="1333"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Balcão de pães e vitrines da padaria" loading="lazy" width="960" height="1280"></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec gal">
+ <div class="w">
+  <p class="rot">Por dentro</p>
+  <h2>Detalhes da casa</h2>
+  <div class="gg">
+   <div data-entra="foto"><div class="pic"><img src="img/luminaria.jpg" alt="Luminária de palha acesa no salão" loading="lazy" width="900" height="900"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/arco.jpg" alt="Parede de tijolo com arco iluminado" loading="lazy" width="700" height="760"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/mesas.jpg" alt="Mesas e cadeiras do salão" loading="lazy" width="1100" height="800"></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec dep azulejo escuro">
+ <div class="w">
+  <p class="rot">Quem foi, gostou</p>
+  <h2 style="color:var(--creme)">Quem deu 5 estrelas</h2>
+  <div class="deps">
+   <figure data-entra="sobe"><div class="e" aria-hidden="true">★★★★★</div><blockquote>Comida muito boa, ambiente agradável e os atendentes são simpáticos. Deixo de recomendação a coxinha que é uma delícia e a torta de morango e quatro leites!</blockquote><figcaption>Sofia D., no Google</figcaption></figure>
+   <figure data-entra="sobe"><div class="e" aria-hidden="true">★★★★★</div><blockquote>Lugar INCRÍVEL, incrível, lindo, organizado, boníssimo preço, e a comida, sem comentários, eu não sabia o que comia primeiro. Vale o desvio de tubarão para vir aqui. Super recomendado.</blockquote><figcaption>Mariana S., no Google</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="sec ped" id="pedido">
+ <div class="w g">
+  <div>
+   <p class="rot">Seu pedido</p>
+   <h2>Monte a mensagem, a gente responde</h2>
+   <p style="color:#4a443b">Marque o que você quer, conte para quando e toque em enviar. O WhatsApp abre com tudo escrito.</p>
+  </div>
+  <form data-pedido="5548999932268" data-oi="Oi, Massa Madre! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+   <fieldset><legend>O que vai hoje?</legend>
+    <label><input type="checkbox" value="bolo de chocolate com morango">Bolo de chocolate com morango</label>
+    <label><input type="checkbox" value="torta de uva">Torta de uva</label>
+    <label><input type="checkbox" value="bolos da vitrine">Bolos da vitrine</label>
+    <label><input type="checkbox" value="doces e tortinhas">Doces e tortinhas</label>
+    <label><input type="checkbox" value="pães">Pães</label>
+    <label><input type="checkbox" value="café">Café</label>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+   <p data-msg aria-live="polite">Oi, Massa Madre! Vim pelo site e quero fazer um pedido.</p>
+   <a class="btn" data-btn data-envia href="https://wa.me/5548999932268" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="sec duv">
+ <div class="w">
+  <p class="rot">Dúvidas</p>
+  <h2>Antes de pedir</h2>
+  <details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e toque em enviar. A mensagem chega pronta no WhatsApp da Massa Madre.</p></details>
+  <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa. Pergunte no WhatsApp.</p></details>
+  <details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp, a resposta vem na conversa.</p></details>
+  <details><summary>Dá para ir até aí?</summary><p>Dá. Fica na Rua José Manoel Mendes, bairro São Bernardo, em Tubarão. Tem mesinhas para sentar.</p></details>
+  <details><summary>Qual o horário?</summary><p>De segunda a sábado, das 6h às 21h. Domingo, das 7h às 21h.</p></details>
+  <details><summary>Como funciona o balcão?</summary><p>Você mesmo se serve. O que for consumido na cafeteria deve passar antes pela balança.</p></details>
+ </div>
+</section>
+
+<section class="sec hor azulejo escuro">
+ <div class="w g">
+  <div>
+   <p class="rot">Horário</p>
+   <h2>Aberto todos os dias</h2>
+   <table>
+    <tr><td>Segunda a sábado</td><td>6h às 21h</td></tr>
+    <tr><td>Domingo</td><td>7h às 21h</td></tr>
+   </table>
+  </div>
+  <div>
+   <p class="rot">Endereço</p>
+   <h2>Venha tomar um café</h2>
+   <address>R. José Manoel Mendes<br>São Bernardo, Tubarão - SC<br>CEP 88708-842</address>
+   <div class="bt">
+    <a class="btn" data-btn href="https://wa.me/5548999932268" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    <a class="btn v" data-btn href="https://maps.google.com/?cid=8719814310970847045" target="_blank" rel="noopener">Abrir no mapa</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer class="rod"><div class="w">Padaria e Cafeteria Massa Madre · Tubarão, SC</div></footer>
+
+<a class="btn fixo" data-btn id="fixo" href="#pedido">Monte o seu pedido</a>
+
+<script src="kit.js" defer></script>
+<script>
+(function(){
+ var f=document.getElementById('fixo'),p=document.getElementById('pedido');
+ function t(){var y=window.scrollY,r=p.getBoundingClientRect();f.classList.toggle('on',y>700&&!(r.top<innerHeight&&r.bottom>0))}
+ addEventListener('scroll',t,{passive:true});t();
+ document.querySelectorAll('[data-pick]').forEach(function(a){a.addEventListener('click',function(){
+  var v=a.getAttribute('data-pick').toLowerCase();
+  document.querySelectorAll('[data-pedido] input[type=checkbox]').forEach(function(c){
+   if(a.getAttribute('data-pick')==='Pães'&&c.value==='pães'||v.indexOf(c.value)===0||c.value===v){c.checked=true;c.dispatchEvent(new Event('change',{bubbles:true}))}})})});
+})();
+</script>
+</body>
+</html>
